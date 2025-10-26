@@ -1,0 +1,6 @@
+streamlit
+pymongo
+google-generativeai
+phidata
+python-dotenv
+requests
